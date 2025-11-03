@@ -1,0 +1,2 @@
+# latihanGit
+First Exercise Git
